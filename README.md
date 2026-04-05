@@ -1,12 +1,4 @@
-## Hi there 👋
-
-<!--
-**Aizah0812/Aizah0812** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...# 💫 About Me:
+# 💫 About Me:
 Hi! I’m Aizah Sarfaraz, a 3nd-year CSE student at Government Engineering College, Vaishali. I’m passionate about coding, building innovative projects, and exploring the latest in web and software development.<br><br>💻 Experienced with React, C++, Python, and full-stack web development.<br>🚀 Love creating practical projects like Let's Connect, Drone prototypes, and other creative tech solutions.<br>🎨 Interested in UI/UX design and building modern, responsive, and user-friendly interfaces.<br>📚 Always learning new tools and frameworks to improve my coding skills and problem-solving abilities.
 
 
@@ -27,10 +19,3 @@ Hi! I’m Aizah Sarfaraz, a 3nd-year CSE student at Government Engineering Colle
 [![](https://visitcount.itsvg.in/api?id=Aizah0812&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
