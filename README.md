@@ -1,4 +1,4 @@
-# 💫 About Me:
+About Me:
 Hi! I’m Aizah Sarfaraz, a 3nd-year CSE student at Government Engineering College, Vaishali. I’m passionate about coding, building innovative projects, and exploring the latest in web and software development.<br><br>💻 Experienced with React, C++, Python, and full-stack web development.<br>🚀 Love creating practical projects like Let's Connect, Drone prototypes, and other creative tech solutions.<br>🎨 Interested in UI/UX design and building modern, responsive, and user-friendly interfaces.<br>📚 Always learning new tools and frameworks to improve my coding skills and problem-solving abilities.
 
 
